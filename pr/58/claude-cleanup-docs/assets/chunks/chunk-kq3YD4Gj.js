@@ -1,0 +1,1 @@
+import{a as e}from"./chunk-Cehk-a2K.js";function t(){return e()?.data}export{t};
